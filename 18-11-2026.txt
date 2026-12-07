@@ -1,9 +1,8 @@
 
 Arrange the following in order of importance
 
-JS, props,UI,web application,forms,router,component,onSubmit,multipages,react,Zustand,US,map,
+JS, props,UI,web application,forms,router,component,onSubmit,multipages,react,Zustand,UX,map,
 filter,onClick,state,buttons,links,validation,CSS,function,global state,nested routes
-
 
 JS
 function
@@ -27,6 +26,7 @@ multipages
 nested routes
 global state
 Zustand
+UX
 
 
 #Top 5 important from the above arrangement
